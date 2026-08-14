@@ -1,0 +1,928 @@
+
+html_content = '''<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="INDUWARA EDITZ - Professional video editing, photo editing, thumbnails, cinematic visuals, and creative digital content. Turning Ideas Into Visuals.">
+    <meta name="keywords" content="video editing, photo editing, thumbnails, cinematic editing, gaming content, social media design, INDUWARA EDITZ">
+    <meta name="author" content="INDUWARA EDITZ">
+    <meta name="theme-color" content="#0a0a0a">
+    <meta property="og:title" content="INDUWARA EDITZ | Turning Ideas Into Visuals">
+    <meta property="og:description" content="Professional video editing, photo editing, thumbnails, and cinematic visuals.">
+    <meta property="og:type" content="website">
+    <title>INDUWARA EDITZ | Turning Ideas Into Visuals</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎬</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loader" class="loader">
+        <div class="loader-content">
+            <div class="loader-logo">INDUWARA EDITZ</div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+            <div class="loader-text">Loading Experience...</div>
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-icon"><i class="fas fa-film"></i></span>
+                <span class="logo-text">INDUWARA<span class="logo-accent">EDITZ</span></span>
+            </a>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+            <div class="particles" id="particles"></div>
+        </div>
+        
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-star"></i>
+                    <span>Premium Creative Studio</span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-line">INDUWARA</span>
+                    <span class="title-line accent">EDITZ</span>
+                </h1>
+                <p class="hero-tagline">Turning Ideas Into Visuals.</p>
+                <p class="hero-description">
+                    Professional video editing, photo editing, thumbnails, cinematic visuals, 
+                    and creative digital content that transforms your vision into stunning reality.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#portfolio" class="btn btn-primary">
+                        <span>View My Work</span>
+                        <i class="fas fa-play"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        <span>Contact Me</span>
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="50">0</span><span class="stat-suffix">+</span>
+                        <span class="stat-label">Projects</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="20">0</span><span class="stat-suffix">+</span>
+                        <span class="stat-label">Clients</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="100">0</span><span class="stat-suffix">+</span>
+                        <span class="stat-label">Designs</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-visual">
+                <div class="visual-card card-1">
+                    <div class="card-glow"></div>
+                    <i class="fas fa-video"></i>
+                    <span>Video Editing</span>
+                </div>
+                <div class="visual-card card-2">
+                    <div class="card-glow"></div>
+                    <i class="fas fa-image"></i>
+                    <span>Photo Editing</span>
+                </div>
+                <div class="visual-card card-3">
+                    <div class="card-glow"></div>
+                    <i class="fas fa-palette"></i>
+                    <span>Thumbnails</span>
+                </div>
+                <div class="visual-card card-4">
+                    <div class="card-glow"></div>
+                    <i class="fas fa-film"></i>
+                    <span>Cinematic</span>
+                </div>
+                <div class="hero-image-wrapper">
+                    <div class="hero-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-user-astronaut"></i>
+                        </div>
+                        <div class="image-ring ring-1"></div>
+                        <div class="image-ring ring-2"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Scroll to explore</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">About Me</span>
+                <h2 class="section-title">About <span class="accent">INDUWARA EDITZ</span></h2>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-image-wrapper">
+                    <div class="about-image">
+                        <div class="about-placeholder">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <div class="about-frame"></div>
+                        <div class="about-dots"></div>
+                    </div>
+                </div>
+                
+                <div class="about-content">
+                    <div class="about-text">
+                        <p class="lead">
+                            Welcome to <strong>INDUWARA EDITZ</strong> — where creativity meets precision. 
+                            I specialize in transforming raw footage and images into captivating visual stories 
+                            that leave lasting impressions.
+                        </p>
+                        <p>
+                            With expertise spanning creative video editing, professional photo manipulation, 
+                            YouTube content creation, gaming edits, click-worthy thumbnails, cinematic visuals, 
+                            and social media content, I bring a versatile skill set tailored to elevate your brand.
+                        </p>
+                        <p>
+                            Whether you're a YouTube creator seeking polished videos, a gamer wanting epic montages, 
+                            a business needing professional visuals, or a social media creator looking for standout content — 
+                            I'm here to turn your ideas into stunning visuals that captivate and convert.
+                        </p>
+                    </div>
+                    
+                    <div class="about-stats">
+                        <div class="about-stat">
+                            <div class="stat-icon"><i class="fas fa-project-diagram"></i></div>
+                            <div class="stat-info">
+                                <span class="stat-value" data-count="50">0</span><span class="stat-plus">+</span>
+                                <span class="stat-name">Projects Completed</span>
+                            </div>
+                        </div>
+                        <div class="about-stat">
+                            <div class="stat-icon"><i class="fas fa-smile"></i></div>
+                            <div class="stat-info">
+                                <span class="stat-value" data-count="20">0</span><span class="stat-plus">+</span>
+                                <span class="stat-name">Happy Clients</span>
+                            </div>
+                        </div>
+                        <div class="about-stat">
+                            <div class="stat-icon"><i class="fas fa-paint-brush"></i></div>
+                            <div class="stat-info">
+                                <span class="stat-value" data-count="100">0</span><span class="stat-plus">+</span>
+                                <span class="stat-name">Designs Created</span>
+                            </div>
+                        </div>
+                        <div class="about-stat">
+                            <div class="stat-icon"><i class="fas fa-calendar-alt"></i></div>
+                            <div class="stat-info">
+                                <span class="stat-value" data-count="2">0</span><span class="stat-plus">+</span>
+                                <span class="stat-name">Years Experience</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">What I Do</span>
+                <h2 class="section-title">My <span class="accent">Services</span></h2>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Service 1: Video Editing -->
+                <div class="service-card" data-aos="fade-up" data-delay="0">
+                    <div class="service-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3 class="service-title">Video Editing</h3>
+                    <p class="service-desc">Professional editing for all platforms with smooth transitions and engaging storytelling.</p>
+                    <ul class="service-list">
+                        <li><i class="fas fa-check"></i> YouTube videos</li>
+                        <li><i class="fas fa-check"></i> Gaming videos</li>
+                        <li><i class="fas fa-check"></i> Shorts / Reels</li>
+                        <li><i class="fas fa-check"></i> Cinematic edits</li>
+                    </ul>
+                    <div class="service-glow"></div>
+                </div>
+
+                <!-- Service 2: Photo Editing -->
+                <div class="service-card" data-aos="fade-up" data-delay="100">
+                    <div class="service-icon">
+                        <i class="fas fa-image"></i>
+                    </div>
+                    <h3 class="service-title">Photo Editing</h3>
+                    <p class="service-desc">Transform ordinary photos into extraordinary visuals with precision and artistry.</p>
+                    <ul class="service-list">
+                        <li><i class="fas fa-check"></i> Professional retouching</li>
+                        <li><i class="fas fa-check"></i> Background removal</li>
+                        <li><i class="fas fa-check"></i> Color grading</li>
+                        <li><i class="fas fa-check"></i> Creative manipulation</li>
+                    </ul>
+                    <div class="service-glow"></div>
+                </div>
+
+                <!-- Service 3: Thumbnail Design -->
+                <div class="service-card" data-aos="fade-up" data-delay="200">
+                    <div class="service-icon">
+                        <i class="fas fa-th-large"></i>
+                    </div>
+                    <h3 class="service-title">Thumbnail Design</h3>
+                    <p class="service-desc">Click-worthy thumbnails designed to maximize views and engagement.</p>
+                    <ul class="service-list">
+                        <li><i class="fas fa-check"></i> YouTube thumbnails</li>
+                        <li><i class="fas fa-check"></i> Gaming thumbnails</li>
+                        <li><i class="fas fa-check"></i> Click-worthy designs</li>
+                        <li><i class="fas fa-check"></i> A/B test variations</li>
+                    </ul>
+                    <div class="service-glow"></div>
+                </div>
+
+                <!-- Service 4: Cinematic Editing -->
+                <div class="service-card" data-aos="fade-up" data-delay="300">
+                    <div class="service-icon">
+                        <i class="fas fa-film"></i>
+                    </div>
+                    <h3 class="service-title">Cinematic Editing</h3>
+                    <p class="service-desc">Hollywood-grade color grading and effects for a premium cinematic feel.</p>
+                    <ul class="service-list">
+                        <li><i class="fas fa-check"></i> Color grading</li>
+                        <li><i class="fas fa-check"></i> Cinematic effects</li>
+                        <li><i class="fas fa-check"></i> Visual storytelling</li>
+                        <li><i class="fas fa-check"></i> LUT application</li>
+                    </ul>
+                    <div class="service-glow"></div>
+                </div>
+
+                <!-- Service 5: Social Media Design -->
+                <div class="service-card" data-aos="fade-up" data-delay="400">
+                    <div class="service-icon">
+                        <i class="fas fa-hashtag"></i>
+                    </div>
+                    <h3 class="service-title">Social Media Design</h3>
+                    <p class="service-desc">Eye-catching graphics optimized for every social platform and audience.</p>
+                    <ul class="service-list">
+                        <li><i class="fas fa-check"></i> Instagram posts</li>
+                        <li><i class="fas fa-check"></i> Facebook graphics</li>
+                        <li><i class="fas fa-check"></i> Reels covers</li>
+                        <li><i class="fas fa-check"></i> Promotional designs</li>
+                    </ul>
+                    <div class="service-glow"></div>
+                </div>
+
+                <!-- Service 6: Gaming Content -->
+                <div class="service-card" data-aos="fade-up" data-delay="500">
+                    <div class="service-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <h3 class="service-title">Gaming Content</h3>
+                    <p class="service-desc">Epic gaming montages and visuals that make your gameplay unforgettable.</p>
+                    <ul class="service-list">
+                        <li><i class="fas fa-check"></i> Gaming montages</li>
+                        <li><i class="fas fa-check"></i> Highlights</li>
+                        <li><i class="fas fa-check"></i> Tournament graphics</li>
+                        <li><i class="fas fa-check"></i> Stream visuals</li>
+                    </ul>
+                    <div class="service-glow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">My Work</span>
+                <h2 class="section-title">Creative <span class="accent">Portfolio</span></h2>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="portfolio-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="video">Video</button>
+                <button class="filter-btn" data-filter="photo">Photo</button>
+                <button class="filter-btn" data-filter="thumbnails">Thumbnails</button>
+                <button class="filter-btn" data-filter="gaming">Gaming</button>
+                <button class="filter-btn" data-filter="cinematic">Cinematic</button>
+            </div>
+            
+            <div class="portfolio-grid">
+                <!-- Portfolio Item 1 -->
+                <div class="portfolio-item" data-category="video">
+                    <div class="portfolio-image">
+                        <div class="portfolio-placeholder" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-info">
+                                <span class="portfolio-category">Video</span>
+                                <h3 class="portfolio-title">YouTube Documentary Edit</h3>
+                                <button class="portfolio-view" data-title="YouTube Documentary Edit" data-category="Video" data-desc="A compelling documentary-style video edit with cinematic transitions and professional color grading.">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 2 -->
+                <div class="portfolio-item" data-category="thumbnails">
+                    <div class="portfolio-image">
+                        <div class="portfolio-placeholder" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                            <i class="fas fa-th-large"></i>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-info">
+                                <span class="portfolio-category">Thumbnails</span>
+                                <h3 class="portfolio-title">Viral Thumbnail Series</h3>
+                                <button class="portfolio-view" data-title="Viral Thumbnail Series" data-category="Thumbnails" data-desc="High-CTR thumbnail designs that boosted channel views by 300%.">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 3 -->
+                <div class="portfolio-item" data-category="gaming">
+                    <div class="portfolio-image">
+                        <div class="portfolio-placeholder" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                            <i class="fas fa-gamepad"></i>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-info">
+                                <span class="portfolio-category">Gaming</span>
+                                <h3 class="portfolio-title">Epic Gaming Montage</h3>
+                                <button class="portfolio-view" data-title="Epic Gaming Montage" data-category="Gaming" data-desc="Fast-paced gaming montage with sync beats and explosive effects.">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 4 -->
+                <div class="portfolio-item" data-category="photo">
+                    <div class="portfolio-image">
+                        <div class="portfolio-placeholder" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                            <i class="fas fa-image"></i>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-info">
+                                <span class="portfolio-category">Photo</span>
+                                <h3 class="portfolio-title">Portrait Retouching</h3>
+                                <button class="portfolio-view" data-title="Portrait Retouching" data-category="Photo" data-desc="Professional portrait retouching with skin smoothing and color correction.">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 5 -->
+                <div class="portfolio-item" data-category="cinematic">
+                    <div class="portfolio-image">
+                        <div class="portfolio-placeholder" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                            <i class="fas fa-film"></i>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-info">
+                                <span class="portfolio-category">Cinematic</span>
+                                <h3 class="portfolio-title">Cinematic Short Film</h3>
+                                <button class="portfolio-view" data-title="Cinematic Short Film" data-category="Cinematic" data-desc="A visually stunning short film with Hollywood-grade color grading.">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 6 -->
+                <div class="portfolio-item" data-category="video">
+                    <div class="portfolio-image">
+                        <div class="portfolio-placeholder" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                            <i class="fas fa-video"></i>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-info">
+                                <span class="portfolio-category">Video</span>
+                                <h3 class="portfolio-title">Product Promo Video</h3>
+                                <button class="portfolio-view" data-title="Product Promo Video" data-category="Video" data-desc="High-energy product promotional video with dynamic motion graphics.">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 7 -->
+                <div class="portfolio-item" data-category="gaming">
+                    <div class="portfolio-image">
+                        <div class="portfolio-placeholder" style="background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-info">
+                                <span class="portfolio-category">Gaming</span>
+                                <h3 class="portfolio-title">Tournament Graphics</h3>
+                                <button class="portfolio-view" data-title="Tournament Graphics" data-category="Gaming" data-desc="Complete tournament branding package including overlays and transitions.">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 8 -->
+                <div class="portfolio-item" data-category="photo">
+                    <div class="portfolio-image">
+                        <div class="portfolio-placeholder" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                            <i class="fas fa-magic"></i>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-info">
+                                <span class="portfolio-category">Photo</span>
+                                <h3 class="portfolio-title">Creative Manipulation</h3>
+                                <button class="portfolio-view" data-title="Creative Manipulation" data-category="Photo" data-desc="Surreal photo manipulation combining multiple elements into one cohesive artwork.">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 9 -->
+                <div class="portfolio-item" data-category="thumbnails">
+                    <div class="portfolio-image">
+                        <div class="portfolio-placeholder" style="background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);">
+                            <i class="fas fa-fire"></i>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-info">
+                                <span class="portfolio-category">Thumbnails</span>
+                                <h3 class="portfolio-title">Gaming Thumbnail Pack</h3>
+                                <button class="portfolio-view" data-title="Gaming Thumbnail Pack" data-category="Thumbnails" data-desc="A complete set of gaming thumbnails designed for maximum click-through rate.">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">Expertise</span>
+                <h2 class="section-title">My <span class="accent">Skills</span></h2>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="skills-grid">
+                <div class="skills-content">
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name"><i class="fas fa-video"></i> Video Editing</span>
+                            <span class="skill-percent">95%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="95"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name"><i class="fas fa-image"></i> Photo Editing</span>
+                            <span class="skill-percent">90%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="90"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name"><i class="fas fa-th-large"></i> Thumbnail Design</span>
+                            <span class="skill-percent">95%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="95"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name"><i class="fas fa-palette"></i> Color Grading</span>
+                            <span class="skill-percent">85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="85"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name"><i class="fas fa-cube"></i> Motion Graphics</span>
+                            <span class="skill-percent">80%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="80"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name"><i class="fas fa-paint-brush"></i> Creative Design</span>
+                            <span class="skill-percent">90%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="90"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skills-visual">
+                    <div class="skills-card">
+                        <div class="skills-ring">
+                            <svg viewBox="0 0 200 200">
+                                <circle class="ring-bg" cx="100" cy="100" r="80"></circle>
+                                <circle class="ring-progress" cx="100" cy="100" r="80" stroke-dasharray="502" stroke-dashoffset="502"></circle>
+                            </svg>
+                            <div class="ring-text">
+                                <span class="ring-number">95%</span>
+                                <span class="ring-label">Overall Skill</span>
+                            </div>
+                        </div>
+                        <div class="skills-tags">
+                            <span class="tag">Premiere Pro</span>
+                            <span class="tag">After Effects</span>
+                            <span class="tag">Photoshop</span>
+                            <span class="tag">DaVinci Resolve</span>
+                            <span class="tag">Lightroom</span>
+                            <span class="tag">Illustrator</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Work Section -->
+    <section id="featured" class="featured">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">Highlighted</span>
+                <h2 class="section-title">Featured <span class="accent">Projects</span></h2>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="featured-grid">
+                <div class="featured-card featured-large">
+                    <div class="featured-image">
+                        <div class="featured-placeholder" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                            <i class="fas fa-crown"></i>
+                        </div>
+                    </div>
+                    <div class="featured-content">
+                        <span class="featured-category">Cinematic</span>
+                        <h3 class="featured-title">Brand Documentary Series</h3>
+                        <p class="featured-desc">A complete documentary series for a major brand, featuring cinematic interviews, B-roll, and professional color grading that elevated their visual identity.</p>
+                        <a href="#portfolio" class="featured-btn">
+                            <span>View Project</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="featured-card">
+                    <div class="featured-image">
+                        <div class="featured-placeholder" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                    </div>
+                    <div class="featured-content">
+                        <span class="featured-category">Gaming</span>
+                        <h3 class="featured-title">Esports Highlight Reel</h3>
+                        <p class="featured-desc">High-octane gaming montage for a professional esports team.</p>
+                        <a href="#portfolio" class="featured-btn">
+                            <span>View Project</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="featured-card">
+                    <div class="featured-image">
+                        <div class="featured-placeholder" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                            <i class="fas fa-camera-retro"></i>
+                        </div>
+                    </div>
+                    <div class="featured-content">
+                        <span class="featured-category">Photo</span>
+                        <h3 class="featured-title">Fashion Editorial</h3>
+                        <p class="featured-desc">Complete photo editing and retouching for a fashion brand campaign.</p>
+                        <a href="#portfolio" class="featured-btn">
+                            <span>View Project</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Me Section -->
+    <section id="why" class="why">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">Advantages</span>
+                <h2 class="section-title">Why <span class="accent">Choose Me</span></h2>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="why-grid">
+                <div class="why-card">
+                    <div class="why-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Creative Ideas</h3>
+                    <p>Fresh, innovative concepts tailored to your brand and audience for maximum impact.</p>
+                </div>
+                
+                <div class="why-card">
+                    <div class="why-icon">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <h3>Professional Quality</h3>
+                    <p>Industry-standard workflows and tools ensuring every project meets the highest standards.</p>
+                </div>
+                
+                <div class="why-card">
+                    <div class="why-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Fast Delivery</h3>
+                    <p>Quick turnaround times without compromising on quality or attention to detail.</p>
+                </div>
+                
+                <div class="why-card">
+                    <div class="why-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>Attention to Detail</h3>
+                    <p>Every pixel, frame, and transition is meticulously crafted for perfection.</p>
+                </div>
+                
+                <div class="why-card">
+                    <div class="why-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>Modern Editing Style</h3>
+                    <p>Staying ahead of trends with cutting-edge techniques and contemporary aesthetics.</p>
+                </div>
+                
+                <div class="why-card">
+                    <div class="why-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Client Satisfaction</h3>
+                    <p>Your vision is my priority. Unlimited revisions until you're 100% satisfied.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">Get In Touch</span>
+                <h2 class="section-title">Let's Create Something <span class="accent">Amazing</span></h2>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-detail">
+                            <h4>Email</h4>
+                            <a href="mailto:induwarainfo@example.com">induwarainfo@example.com</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-detail">
+                            <h4>Response Time</h4>
+                            <p>Within 24 hours</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <div class="contact-detail">
+                            <h4>Availability</h4>
+                            <p>Worldwide Remote</p>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <h4>Follow Me</h4>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                            <a href="#" class="social-icon" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-icon" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-wrapper">
+                    <form id="contactForm" class="contact-form" novalidate>
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" placeholder="John Doe" required>
+                            <span class="form-error" id="nameError">Please enter your name</span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                            <span class="form-error" id="emailError">Please enter a valid email</span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="projectType">Project Type</label>
+                            <select id="projectType" name="projectType" required>
+                                <option value="" disabled selected>Select project type</option>
+                                <option value="video">Video Editing</option>
+                                <option value="photo">Photo Editing</option>
+                                <option value="thumbnail">Thumbnail Design</option>
+                                <option value="cinematic">Cinematic Editing</option>
+                                <option value="social">Social Media Design</option>
+                                <option value="gaming">Gaming Content</option>
+                                <option value="other">Other</option>
+                            </select>
+                            <span class="form-error" id="projectTypeError">Please select a project type</span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+                            <span class="form-error" id="messageError">Please enter your message</span>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                    
+                    <div id="formSuccess" class="form-success">
+                        <i class="fas fa-check-circle"></i>
+                        <h3>Message Sent!</h3>
+                        <p>Thank you for reaching out. I'll get back to you within 24 hours.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <a href="#home" class="footer-logo">
+                        <span class="logo-icon"><i class="fas fa-film"></i></span>
+                        <span class="logo-text">INDUWARA<span class="logo-accent">EDITZ</span></span>
+                    </a>
+                    <p class="footer-tagline">Turning Ideas Into Visuals.</p>
+                    <p class="footer-desc">Professional video editing, photo editing, thumbnails, and creative digital content for creators and businesses worldwide.</p>
+                </div>
+                
+                <div class="footer-nav">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-services">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Video Editing</a></li>
+                        <li><a href="#services">Photo Editing</a></li>
+                        <li><a href="#services">Thumbnail Design</a></li>
+                        <li><a href="#services">Cinematic Editing</a></li>
+                        <li><a href="#services">Social Media Design</a></li>
+                        <li><a href="#services">Gaming Content</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-social">
+                    <h4>Connect</h4>
+                    <div class="footer-social-icons">
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 INDUWARA EDITZ. All Rights Reserved.</p>
+                <p class="footer-credit">Crafted with <i class="fas fa-heart"></i> and creativity</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <div class="lightbox-content">
+            <button class="lightbox-close" aria-label="Close lightbox">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="lightbox-image">
+                <div class="lightbox-placeholder" id="lightboxPlaceholder">
+                    <i class="fas fa-image"></i>
+                </div>
+            </div>
+            <div class="lightbox-info">
+                <span class="lightbox-category" id="lightboxCategory">Category</span>
+                <h3 class="lightbox-title" id="lightboxTitle">Project Title</h3>
+                <p class="lightbox-desc" id="lightboxDesc">Project description goes here.</p>
+            </div>
+        </div>
+        <div class="lightbox-overlay"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>'''
+
+with open('/mnt/agents/output/index.html', 'w', encoding='utf-8') as f:
+    f.write(html_content)
+
+print("index.html created successfully!")
